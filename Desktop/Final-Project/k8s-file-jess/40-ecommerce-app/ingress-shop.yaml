@@ -19,10 +19,10 @@ spec:
   ingressClassName: nginx
   tls:
     - hosts:
-        - shop.digitalwitch.online
+        - shop.jaytreats.store
       secretName: shop-tls
   rules:
-    - host: shop.digitalwitch.online
+    - host: shop.jaytreats.store
       http:
         paths:
           - path: /

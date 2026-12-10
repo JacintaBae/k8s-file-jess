@@ -19,7 +19,7 @@ spec:
       enableServiceLinks: false
       containers:
         - name: accounting
-          image: 060647991200.dkr.ecr.us-east-2.amazonaws.com/ecomerce/accounting:latest
+          image: 296890349261.dkr.ecr.eu-west-1.amazonaws.com/ecomerce/accounting:latest
           envFrom:
             - configMapRef:
                 name: app-env

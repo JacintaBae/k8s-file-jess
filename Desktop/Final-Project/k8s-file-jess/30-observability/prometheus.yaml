@@ -1,5 +1,4 @@
-# Prometheus - metrics at https://prometheus.digitalwitch.online
-# (protected by NGINX basic auth). Receives metrics from the collector over
+# Prometheus - metrics at https://prometheus.jaytreats.store 
 # OTLP (--web.enable-otlp-receiver); keeps 7 days of data on a gp3 volume.
 apiVersion: v1
 kind: Service
@@ -50,7 +49,7 @@ spec:
             - --web.console.libraries=/etc/prometheus/console_libraries
             - --web.enable-lifecycle
             - --web.route-prefix=/
-            - --web.external-url=https://prometheus.digitalwitch.online/
+            - --web.external-url=https://prometheus.jaytreats.store/
             - --web.enable-otlp-receiver
             - --enable-feature=exemplar-storage
           ports:
